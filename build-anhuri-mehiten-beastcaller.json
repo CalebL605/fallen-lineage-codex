@@ -1,0 +1,189 @@
+{
+  "version": 2,
+  "name": "Anhuri / Mehiten — Shielded Pack",
+  "notes": "Magic Beastcaller with Regen, party protection and a Shield when Vigilance is spent.\nPlay: Prelude starts Wild Growth without spending the normal turn action, while still paying its Energy cost. This supplies Regen and Druid-tree Fortify. Use Hawk Spirit to mark a priority target and spend available Vigilance on a meaningful hit. Mehiten’s Shield then follows the stacks spent.\nLimits: Mehiten’s racial Shield scales from max HP, not directly from Magic. Magic is chosen for the lineage bonus and the class’s normal damage/healing scaling; use HP equipment alongside it. Vigilance is spent by an enemy hit from your Attack or skill. Do not assume every follow-up pack bite receives a fresh full-stack bonus.\nProgression: Use ordinary Magic Mage progression until Druid. Wild Growth and Thornroot establish the support/status foundation before Beastcaller skills unlock.",
+  "character": {
+    "race": "anhuri",
+    "lineage": "mehiten",
+    "origin": "acolyte",
+    "base": "mage",
+    "level": 70,
+    "superStage": 3,
+    "ultraStage": 3,
+    "gemcutter": 5
+  },
+  "general": [
+    "node-1700-1016",
+    "node-hi-8152-4868",
+    "node-1559-1013",
+    "node-1491-1015",
+    "node-1527-1076",
+    "node-1542-0922",
+    "node-1460-0874",
+    "node-1376-1012",
+    "node-hi-6454-5722",
+    "node-1136-1146",
+    "node-hi-4653-5722",
+    "node-0855-1145",
+    "node-0809-1245",
+    "node-0765-1319",
+    "node-0809-1043",
+    "node-0765-0971",
+    "node-1375-1280",
+    "node-1460-1414",
+    "node-1534-1555",
+    "node-1609-1696",
+    "node-1768-1690",
+    "node-hi-9634-8422",
+    "node-hi-10428-8450",
+    "node-2245-1696",
+    "node-hi-11594-7771",
+    "node-2394-1414",
+    "node-2479-1280",
+    "node-2425-1207",
+    "node-2412-1280",
+    "node-hi-9634-9053",
+    "node-1865-1772",
+    "node-1807-1825",
+    "node-1759-1843",
+    "node-video-8812-9484",
+    "node-1713-1939",
+    "node-1695-1877",
+    "node-1645-1863",
+    "node-1681-1837",
+    "node-1820-1613",
+    "node-1143-1099",
+    "node-1099-1097",
+    "node-1055-1093",
+    "node-1006-1094",
+    "node-hi-7654-9150",
+    "node-1595-1909",
+    "node-1523-1937",
+    "node-1551-2009",
+    "node-1574-1964",
+    "node-hi-9634-9682",
+    "node-1928-2140",
+    "node-1880-2078",
+    "node-1833-2017",
+    "node-2563-1144",
+    "node-2479-1010",
+    "node-2394-0874",
+    "node-2353-0898",
+    "node-2281-0869",
+    "node-1350-0812",
+    "node-1242-0748",
+    "node-1064-0646",
+    "node-0999-0609",
+    "node-hi-4539-3369",
+    "node-0833-0715",
+    "node-hi-8960-10180",
+    "node-hi-9439-9610",
+    "node-hi-8619-9170",
+    "node-1883-2013",
+    "node-1839-1865",
+    "node-1691-1793",
+    "node-1869-1727"
+  ],
+  "super": {
+    "classId": "super-druid",
+    "nodes": [
+      "super-druid-c1",
+      "super-druid-c2",
+      "super-druid-c3",
+      "super-druid-c4",
+      "super-druid-r1",
+      "super-druid-r2"
+    ]
+  },
+  "ultra": {
+    "classId": "ultra-beastcaller",
+    "nodes": [
+      "ultra-beastcaller-c1",
+      "ultra-beastcaller-c2",
+      "ultra-beastcaller-c3",
+      "ultra-beastcaller-c4",
+      "ultra-beastcaller-r1",
+      "ultra-beastcaller-r2"
+    ]
+  },
+  "loadout": [
+    {
+      "skillId": "druid-wild-growth",
+      "gems": [
+        "prelude"
+      ]
+    },
+    {
+      "skillId": "beastcaller-hawk-spirit",
+      "gems": [
+        "renew",
+        "momentum"
+      ]
+    },
+    {
+      "skillId": "druid-thornroot",
+      "gems": [
+        "contagion",
+        "echo"
+      ]
+    },
+    null
+  ],
+  "ultimate": {
+    "skillId": "beastcaller-stampede",
+    "gems": [
+      "uplift"
+    ]
+  },
+  "planning": true,
+  "stats": {
+    "strength": 0,
+    "agility": 0,
+    "magic": 198,
+    "spirit": 0
+  },
+  "statMode": "pool",
+  "equipment": {
+    "weapon": "nightglass-staff",
+    "offhand": "",
+    "quiver": "",
+    "head": "witherwreath",
+    "torso": "briarmail",
+    "feet": "aurelian-sabatons",
+    "amulet": "wellspring-pendant",
+    "ring1": "viper-coil",
+    "ring2": "steadyhand-ring"
+  },
+  "statChoices": {
+    "node-hi-8152-4868": "magic",
+    "node-1542-0922": "magic",
+    "node-1460-0874": "magic",
+    "node-1376-1012": "magic",
+    "node-hi-6454-5722": "magic",
+    "node-1136-1146": "magic",
+    "node-hi-4653-5722": "magic",
+    "node-1375-1280": "magic",
+    "node-1460-1414": "magic",
+    "node-1534-1555": "magic",
+    "node-1609-1696": "magic",
+    "node-1768-1690": "magic",
+    "node-hi-9634-8422": "magic",
+    "node-hi-10428-8450": "magic",
+    "node-2245-1696": "magic",
+    "node-hi-11594-7771": "magic",
+    "node-2394-1414": "magic",
+    "node-2479-1280": "magic",
+    "node-hi-9634-9053": "magic",
+    "node-hi-7654-9150": "magic",
+    "node-hi-9634-9682": "magic",
+    "node-1928-2140": "magic",
+    "node-1880-2078": "magic",
+    "node-2563-1144": "magic",
+    "node-2479-1010": "magic",
+    "node-2394-0874": "magic",
+    "node-2353-0898": "magic",
+    "node-1350-0812": "magic",
+    "node-1242-0748": "magic",
+    "node-1064-0646": "magic"
+  }
+}

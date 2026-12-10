@@ -1,0 +1,189 @@
+{
+  "version": 2,
+  "name": "Sekmar / Sacmis — Ember Fox",
+  "notes": "Strength-converted fire and Burn, with Unseen Blade guaranteeing critical hits from Hidden instead of stacking crit chance or Marked.\nPlay: Nightwhisper Boots supply starting Hidden. While Hidden is active, spend its opening on Foxfire for a full-Power fire hit and Burn; Unseen Blade makes hits made from Hidden critical. Contagion spreads the skill statuses. Fox Decoy restores Tails and supplies another Hidden window. Unison shares its compatible buffs with allies, or extends Hidden by 1 turn when no other ally is standing, at +1 Energy. Fading Step in the General tree grants Hidden on a successful dodge. Blur supplies dodge and the first-hit dodge; Escape Artist is once-per-fight emergency cover. Outlaw takes No Rules so your hits cannot be blocked.\nLimits: Unseen Blade is the crit source. The General tree contains no Sun category, crit-chance small nodes, Marked investment, Everlasting Flame or Killing Edge. Incidental crits remain possible outside Hidden, but the build does not rely on rolling them. Hidden suppresses incoming targeting, so this version prioritizes deliberate fire burst and safety over taking hits for Tail retaliation. Fading Step requires an actual dodge and cannot guarantee Hidden every turn. No Rules requires the +10% crit-chance small node in Outlaw; the crit engine still comes from Hidden.\nProgression: Invest in Strength and choose Exile. Before Foxfire, use Strength on Twin Cut and Rob; move Twin Cut’s assignment to Foxfire when unlocked. Basic Attack and unconverted Rogue skills stay Agility-scaled.",
+  "character": {
+    "race": "sekmar",
+    "lineage": "sacmis",
+    "origin": "exile",
+    "base": "rogue",
+    "level": 70,
+    "superStage": 3,
+    "ultraStage": 3,
+    "gemcutter": 5
+  },
+  "general": [
+    "node-1700-1280",
+    "node-1620-1322",
+    "node-1542-1366",
+    "node-1460-1414",
+    "node-1534-1555",
+    "node-1609-1696",
+    "node-1768-1690",
+    "node-hi-9634-8422",
+    "node-hi-10428-8450",
+    "node-2245-1696",
+    "node-hi-11594-7771",
+    "node-2394-1414",
+    "node-2479-1280",
+    "node-2563-1144",
+    "node-hi-13593-5722",
+    "node-2924-1144",
+    "node-2997-1145",
+    "node-3043-1043",
+    "node-3091-0971",
+    "node-1375-1280",
+    "node-hi-6454-5722",
+    "node-1376-1012",
+    "node-1460-0874",
+    "node-hi-7284-4753",
+    "node-1491-1015",
+    "node-1559-1013",
+    "node-1527-1076",
+    "node-1350-0812",
+    "node-1242-0748",
+    "node-1064-0646",
+    "node-0999-0609",
+    "node-hi-4539-3369",
+    "node-0833-0715",
+    "node-1136-1146",
+    "node-1143-1099",
+    "node-1099-1097",
+    "node-1055-1093",
+    "node-1006-1094",
+    "node-1350-1478",
+    "node-1241-1540",
+    "node-1064-1642",
+    "node-1105-1647",
+    "node-1151-1669",
+    "node-1155-1721",
+    "node-hi-7654-9150",
+    "node-1427-1865",
+    "node-1391-1863",
+    "node-1351-1857",
+    "node-1280-1040",
+    "node-2425-1207",
+    "node-2412-1280",
+    "node-0999-1679",
+    "node-hi-4540-8075",
+    "node-0833-1575",
+    "node-1009-1791",
+    "node-video-5038-9388",
+    "node-2479-1010",
+    "node-1335-1819",
+    "node-1325-1783",
+    "node-1195-1773",
+    "node-1229-1743",
+    "node-0913-1729",
+    "node-1193-1641",
+    "node-3097-1145",
+    "node-2343-0977",
+    "node-2033-1613",
+    "node-2389-1009",
+    "node-2433-0995",
+    "node-2353-0898",
+    "node-2281-0869"
+  ],
+  "super": {
+    "classId": "super-outlaw",
+    "nodes": [
+      "super-outlaw-l1",
+      "super-outlaw-l2",
+      "super-outlaw-r1",
+      "super-outlaw-r2",
+      "super-outlaw-l3",
+      "super-outlaw-l4"
+    ]
+  },
+  "ultra": {
+    "classId": "ultra-nine-tails",
+    "nodes": [
+      "ultra-nine-tails-l1",
+      "ultra-nine-tails-l2",
+      "ultra-nine-tails-l3",
+      "ultra-nine-tails-l4",
+      "ultra-nine-tails-r1",
+      "ultra-nine-tails-r2"
+    ]
+  },
+  "loadout": [
+    {
+      "skillId": "nine-tails-foxfire",
+      "gems": [
+        "strength-gem",
+        "contagion"
+      ]
+    },
+    {
+      "skillId": "outlaw-rob",
+      "gems": [
+        "strength-gem",
+        "renew"
+      ]
+    },
+    {
+      "skillId": "nine-tails-fox-decoy",
+      "gems": [
+        "unison"
+      ]
+    },
+    null
+  ],
+  "ultimate": {
+    "skillId": "nine-tails-the-nine-tailed-fox",
+    "gems": [
+      "strength-gem",
+      "sacrifice"
+    ]
+  },
+  "planning": true,
+  "stats": {
+    "strength": 196,
+    "agility": 0,
+    "magic": 0,
+    "spirit": 0
+  },
+  "statMode": "pool",
+  "equipment": {
+    "weapon": "rimefang-dagger",
+    "offhand": "blademaster-s-dagger",
+    "quiver": "",
+    "head": "astren-hat",
+    "torso": "astren-robe",
+    "feet": "nightwhisper-boots",
+    "amulet": "war-lion-badge",
+    "ring1": "caldera-ring",
+    "ring2": "the-stopped-hour"
+  },
+  "statChoices": {
+    "node-1620-1322": "strength",
+    "node-1542-1366": "strength",
+    "node-1460-1414": "strength",
+    "node-1534-1555": "strength",
+    "node-1609-1696": "strength",
+    "node-1768-1690": "strength",
+    "node-hi-9634-8422": "strength",
+    "node-hi-10428-8450": "strength",
+    "node-2245-1696": "strength",
+    "node-hi-11594-7771": "strength",
+    "node-2394-1414": "strength",
+    "node-2479-1280": "strength",
+    "node-2563-1144": "strength",
+    "node-hi-13593-5722": "strength",
+    "node-2924-1144": "strength",
+    "node-1375-1280": "strength",
+    "node-hi-6454-5722": "strength",
+    "node-1376-1012": "strength",
+    "node-1460-0874": "strength",
+    "node-1350-0812": "strength",
+    "node-1242-0748": "strength",
+    "node-1064-0646": "strength",
+    "node-1136-1146": "strength",
+    "node-1350-1478": "strength",
+    "node-1241-1540": "strength",
+    "node-1064-1642": "strength",
+    "node-hi-7654-9150": "strength",
+    "node-2479-1010": "strength",
+    "node-2353-0898": "agility"
+  }
+}

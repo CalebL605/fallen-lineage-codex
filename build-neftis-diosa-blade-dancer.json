@@ -1,0 +1,181 @@
+{
+  "version": 2,
+  "name": "Neftis / Diosa — Second-Chance Dancer",
+  "notes": "Agility dodge/counter Duelist with Bleed sustain; Lifeline and Diosa are emergency insurance.\nPlay: Challenge the priority enemy to establish Duel and retain the immediate extra action. Use Riposte for the defensive Counter window. The Duelist capstone keeps Counter from being consumed while Duel is active.\nLimits: Diosa’s two Counter belong to the Lifeline variant. They are not treated as a permanent two-Counter-per-turn engine. Blood Rite adds self-Bleed each turn. Monitor the actual recovery and damage taken; remove that Keystone if it makes early progression unstable.\nProgression: Build dodge and healing before taking Blood Rite. The lower-risk version can leave Blood Rite unallocated until its self-Bleed is manageable.",
+  "character": {
+    "race": "neftis",
+    "lineage": "diosa",
+    "origin": "hunter",
+    "base": "rogue",
+    "level": 70,
+    "superStage": 3,
+    "ultraStage": 3,
+    "gemcutter": 5
+  },
+  "general": [
+    "node-1700-1280",
+    "node-1620-1322",
+    "node-1542-1366",
+    "node-1460-1414",
+    "node-1534-1555",
+    "node-1609-1696",
+    "node-1768-1690",
+    "node-hi-9634-8422",
+    "node-hi-10428-8450",
+    "node-2245-1696",
+    "node-2323-1830",
+    "node-2425-2008",
+    "node-2540-1940",
+    "node-2658-1874",
+    "node-hi-11594-7771",
+    "node-2371-1589",
+    "node-2411-1627",
+    "node-2477-1629",
+    "node-2549-1643",
+    "node-2597-1675",
+    "node-2593-1743",
+    "node-2659-1767",
+    "node-2644-1714",
+    "node-1547-1289",
+    "node-1489-1279",
+    "node-1439-1269",
+    "node-2394-1414",
+    "node-2479-1280",
+    "node-2563-1144",
+    "node-2479-1010",
+    "node-2394-0874",
+    "node-2353-0898",
+    "node-2343-0977",
+    "node-2425-1207",
+    "node-2412-1280",
+    "node-2281-0869",
+    "node-2463-2071",
+    "node-2397-2163",
+    "node-2362-2240",
+    "node-hi-13612-8789",
+    "node-2790-1642",
+    "node-2854-1679",
+    "node-2843-1790",
+    "node-2847-1877",
+    "node-2285-1009",
+    "node-2303-1117",
+    "node-2257-1121",
+    "node-2395-1091",
+    "node-2441-1084",
+    "node-2389-1009",
+    "node-2433-0995",
+    "node-2320-0734",
+    "node-2246-0594",
+    "node-hi-10429-2995",
+    "node-2099-0505",
+    "node-2117-0439",
+    "node-hi-9633-3023",
+    "node-1865-0647",
+    "node-1831-0725",
+    "node-hi-11613-2292",
+    "node-2281-0349",
+    "node-2299-0309",
+    "node-hi-10245-2277",
+    "node-2005-0335",
+    "node-2009-0289",
+    "node-2011-0247",
+    "node-2016-0196",
+    "node-1871-0803",
+    "node-1817-0675",
+    "node-hi-14729-8075"
+  ],
+  "super": {
+    "classId": "super-duelist",
+    "nodes": [
+      "super-duelist-l1",
+      "super-duelist-l2",
+      "super-duelist-c1",
+      "super-duelist-c2",
+      "super-duelist-c3",
+      "super-duelist-c4"
+    ]
+  },
+  "ultra": {
+    "classId": "ultra-blade-dancer",
+    "nodes": [
+      "ultra-blade-dancer-l1",
+      "ultra-blade-dancer-l2",
+      "ultra-blade-dancer-l3",
+      "ultra-blade-dancer-l4",
+      "ultra-blade-dancer-r1",
+      "ultra-blade-dancer-r2"
+    ]
+  },
+  "loadout": [
+    {
+      "skillId": "duelist-challenge",
+      "gems": []
+    },
+    {
+      "skillId": "duelist-riposte",
+      "gems": [
+        "echo"
+      ]
+    },
+    {
+      "skillId": "blade-dancer-veil-cut",
+      "gems": [
+        "renew"
+      ]
+    },
+    null
+  ],
+  "ultimate": {
+    "skillId": "blade-dancer-the-dance-of-veils",
+    "gems": [
+      "uplift"
+    ]
+  },
+  "planning": true,
+  "stats": {
+    "strength": 0,
+    "agility": 190,
+    "magic": 0,
+    "spirit": 0
+  },
+  "statMode": "pool",
+  "equipment": {
+    "weapon": "blademaster-s-dagger",
+    "offhand": "red-widow-s-fang",
+    "quiver": "",
+    "head": "hawk-rider-s-helm",
+    "torso": "deshret",
+    "feet": "bloodfever-greaves",
+    "amulet": "eneth",
+    "ring1": "quickdraw-ring",
+    "ring2": "windstep-ring"
+  },
+  "statChoices": {
+    "node-1620-1322": "agility",
+    "node-1542-1366": "agility",
+    "node-1460-1414": "agility",
+    "node-1534-1555": "agility",
+    "node-1609-1696": "agility",
+    "node-1768-1690": "agility",
+    "node-hi-9634-8422": "agility",
+    "node-hi-10428-8450": "agility",
+    "node-2245-1696": "agility",
+    "node-2323-1830": "agility",
+    "node-2425-2008": "agility",
+    "node-2540-1940": "agility",
+    "node-hi-11594-7771": "agility",
+    "node-2394-1414": "agility",
+    "node-2479-1280": "agility",
+    "node-2563-1144": "agility",
+    "node-2479-1010": "agility",
+    "node-2394-0874": "agility",
+    "node-2353-0898": "agility",
+    "node-hi-13612-8789": "agility",
+    "node-2790-1642": "agility",
+    "node-2320-0734": "agility",
+    "node-2246-0594": "agility",
+    "node-hi-10429-2995": "agility",
+    "node-hi-9633-3023": "agility",
+    "node-hi-11613-2292": "agility"
+  }
+}

@@ -1,0 +1,185 @@
+{
+  "version": 2,
+  "name": "Sobekan / Ombo — Runic Counterguard",
+  "notes": "Offensive Strength Rune Knight: block into Counter, Ombo Energy refunds, holy counterattacks and a harder-hitting Runebreak.\nPlay: Prelude opens with Rune of Warding, paying its Energy cost and starting its cooldown. Shield and Fortify protect the counter loop, while Runeglow activates Rune Shield’s block bonus. Focus when Energy is low: Sobekan adds Counter and Meditation improves Focus. Answering Blow supplies Counter when you block. Ombo refunds 1 Energy when an actual counter strike happens, not merely when you block or gain Counter.\nLimits: Rune Knight supplies Runeglow on block; Answering Blow is the required bridge from block to Counter. Ombo requires the counter strike itself. The game’s trigger ordering and encounter attack patterns still govern refund frequency. This allocation gives up Never Yield and Living Runes for Crusader and Shattering Runes. Retain block, HP and Shield protection; it is an offensive brawler, not an invulnerability loop.\nProgression: Invest in Strength and choose Exile. As Knight, prioritize the block-to-Counter General nodes and enough defenses to survive. Complete Crusader for holy Attacks; then take Rune Knight’s offensive left branch and Rune Shield.",
+  "character": {
+    "race": "sobekan",
+    "lineage": "ombo",
+    "origin": "exile",
+    "base": "warrior",
+    "level": 70,
+    "superStage": 3,
+    "ultraStage": 3,
+    "gemcutter": 5
+  },
+  "general": [
+    "node-1700-1016",
+    "node-hi-8152-4868",
+    "node-1629-0893",
+    "node-1596-0834",
+    "node-1525-0835",
+    "node-1460-0874",
+    "node-1376-1012",
+    "node-hi-6454-5722",
+    "node-1375-1280",
+    "node-1460-1414",
+    "node-1534-1555",
+    "node-1609-1696",
+    "node-1768-1690",
+    "node-hi-9634-8422",
+    "node-hi-10428-8450",
+    "node-2245-1696",
+    "node-2323-1830",
+    "node-2425-2008",
+    "node-2463-2071",
+    "node-2573-2061",
+    "node-2660-2066",
+    "node-2397-2163",
+    "node-2362-2240",
+    "node-1559-1013",
+    "node-1491-1015",
+    "node-1350-0812",
+    "node-1242-0748",
+    "node-1064-0646",
+    "node-0999-0609",
+    "node-hi-4539-3369",
+    "node-0833-0715",
+    "node-1136-1146",
+    "node-1143-1099",
+    "node-1099-1097",
+    "node-1055-1093",
+    "node-1006-1094",
+    "node-hi-11594-7771",
+    "node-2394-1414",
+    "node-2479-1280",
+    "node-2563-1144",
+    "node-hi-13593-5722",
+    "node-2785-1212",
+    "node-2850-1233",
+    "node-2425-1207",
+    "node-2412-1280",
+    "node-1820-1613",
+    "node-1527-1076",
+    "node-1280-1040",
+    "node-1729-1585",
+    "node-1666-1545",
+    "node-1575-1507",
+    "node-1671-1501",
+    "node-1719-1483",
+    "node-2457-1407",
+    "node-2497-1427",
+    "node-2601-1365",
+    "node-2679-1471",
+    "node-2693-1537",
+    "node-2761-1543",
+    "node-2733-1493",
+    "node-2312-1366",
+    "node-2228-1318",
+    "node-2232-1407",
+    "node-2255-1463",
+    "node-2285-1497",
+    "node-2479-1010",
+    "node-2394-0874",
+    "node-2353-0898",
+    "node-2281-0869",
+    "node-hi-12556-10789"
+  ],
+  "super": {
+    "classId": "super-knight",
+    "nodes": [
+      "super-knight-l1",
+      "super-knight-l2",
+      "super-knight-r1",
+      "super-knight-r2",
+      "super-knight-r3",
+      "super-knight-r4"
+    ]
+  },
+  "ultra": {
+    "classId": "ultra-rune-knight",
+    "nodes": [
+      "ultra-rune-knight-l1",
+      "ultra-rune-knight-l2",
+      "ultra-rune-knight-l3",
+      "ultra-rune-knight-l4",
+      "ultra-rune-knight-r1",
+      "ultra-rune-knight-r2"
+    ]
+  },
+  "loadout": [
+    {
+      "skillId": "rune-knight-rune-of-warding",
+      "gems": [
+        "prelude"
+      ]
+    },
+    {
+      "skillId": "rune-knight-runic-strike",
+      "gems": [
+        "echo"
+      ]
+    },
+    {
+      "skillId": "knight-judgement",
+      "gems": [
+        "contagion"
+      ]
+    },
+    null
+  ],
+  "ultimate": {
+    "skillId": "rune-knight-runebreak",
+    "gems": [
+      "sacrifice"
+    ]
+  },
+  "planning": true,
+  "stats": {
+    "strength": 194,
+    "agility": 0,
+    "magic": 0,
+    "spirit": 0
+  },
+  "statMode": "pool",
+  "equipment": {
+    "weapon": "nightwing",
+    "offhand": "",
+    "quiver": "",
+    "head": "astren-hat",
+    "torso": "stormmantle",
+    "feet": "aurelian-sabatons",
+    "amulet": "banneret-s-chain",
+    "ring1": "palace-guard-ring",
+    "ring2": "the-stopped-hour"
+  },
+  "statChoices": {
+    "node-hi-8152-4868": "strength",
+    "node-1460-0874": "strength",
+    "node-1376-1012": "strength",
+    "node-hi-6454-5722": "strength",
+    "node-1375-1280": "strength",
+    "node-1460-1414": "strength",
+    "node-1534-1555": "strength",
+    "node-1609-1696": "strength",
+    "node-1768-1690": "strength",
+    "node-hi-9634-8422": "strength",
+    "node-hi-10428-8450": "strength",
+    "node-2245-1696": "strength",
+    "node-2323-1830": "strength",
+    "node-2425-2008": "strength",
+    "node-1350-0812": "strength",
+    "node-1242-0748": "strength",
+    "node-1064-0646": "strength",
+    "node-1136-1146": "strength",
+    "node-hi-11594-7771": "strength",
+    "node-2394-1414": "strength",
+    "node-2479-1280": "strength",
+    "node-2563-1144": "strength",
+    "node-hi-13593-5722": "strength",
+    "node-2312-1366": "strength",
+    "node-2228-1318": "strength",
+    "node-2479-1010": "strength",
+    "node-2394-0874": "strength",
+    "node-2353-0898": "strength"
+  }
+}

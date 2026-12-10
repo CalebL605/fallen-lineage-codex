@@ -1,0 +1,186 @@
+{
+  "version": 2,
+  "name": "Thothan / Tunel — Third-Cast Exorcist",
+  "notes": "An experimental Magic caster that times Tunel’s third-cast coverage around Binding Seal or Smite.\nPlay: Track Reckoning’s eligible Energy-costing casts. Prefer a useful support spell or setup spell for the first two casts. Aim the third eligible cast at Binding Seal or Smite so Tunel can give a single-target spell group coverage. This is the fun interaction to test.\nLimits: The proposed Tunel sequence has not been combat-tested. Confirm the live third-cast indicator, target expansion and Sigil resolution before relying on a rotation. Zero-cost casts and Echo repeats are not assumed to advance Reckoning. Astren Hat and Quick Draw are excluded to avoid deliberately reducing the selected normal spells to zero cost.\nProgression: Start Mage with normal Magic investment. Use Firebolt until Priest supplies Smite and Mend.",
+  "character": {
+    "race": "thothan",
+    "lineage": "tunel",
+    "origin": "scholar",
+    "base": "mage",
+    "level": 70,
+    "superStage": 3,
+    "ultraStage": 3,
+    "gemcutter": 5
+  },
+  "general": [
+    "node-1700-1016",
+    "node-hi-8152-4868",
+    "node-1559-1013",
+    "node-1491-1015",
+    "node-1527-1076",
+    "node-1542-0922",
+    "node-1460-0874",
+    "node-1350-0812",
+    "node-1242-0748",
+    "node-1064-0646",
+    "node-0999-0609",
+    "node-hi-4539-3369",
+    "node-0833-0715",
+    "node-1376-1012",
+    "node-hi-6454-5722",
+    "node-1136-1146",
+    "node-1143-1099",
+    "node-1099-1097",
+    "node-1055-1093",
+    "node-1006-1094",
+    "node-1375-1280",
+    "node-1460-1414",
+    "node-1534-1555",
+    "node-1609-1696",
+    "node-1768-1690",
+    "node-hi-9634-8422",
+    "node-hi-9634-9053",
+    "node-1865-1772",
+    "node-1807-1825",
+    "node-1759-1843",
+    "node-video-8812-9484",
+    "node-video-8984-9341",
+    "node-hi-10428-8450",
+    "node-2245-1696",
+    "node-hi-11594-7771",
+    "node-2394-1414",
+    "node-2479-1280",
+    "node-2425-1207",
+    "node-2412-1280",
+    "node-1713-1939",
+    "node-1695-1877",
+    "node-1645-1863",
+    "node-1681-1837",
+    "node-1820-1613",
+    "node-hi-7654-9150",
+    "node-1595-1909",
+    "node-1523-1937",
+    "node-1551-2009",
+    "node-1574-1964",
+    "node-hi-9634-9682",
+    "node-1928-2140",
+    "node-1880-2078",
+    "node-1833-2017",
+    "node-2563-1144",
+    "node-2479-1010",
+    "node-2394-0874",
+    "node-2353-0898",
+    "node-2281-0869",
+    "node-hi-8960-10180",
+    "node-hi-9439-9610",
+    "node-hi-8619-9170",
+    "node-1883-2013",
+    "node-1839-1865",
+    "node-1691-1793",
+    "node-1869-1727",
+    "node-1709-1627",
+    "node-1817-1541",
+    "node-2367-1269",
+    "node-1501-1111",
+    "node-hi-7284-4753"
+  ],
+  "super": {
+    "classId": "super-priest",
+    "nodes": [
+      "super-priest-l1",
+      "super-priest-l2",
+      "super-priest-c1",
+      "super-priest-c2",
+      "super-priest-c3",
+      "super-priest-c4"
+    ]
+  },
+  "ultra": {
+    "classId": "ultra-exorcist",
+    "nodes": [
+      "ultra-exorcist-l1",
+      "ultra-exorcist-l2",
+      "ultra-exorcist-l3",
+      "ultra-exorcist-l4",
+      "ultra-exorcist-c1",
+      "ultra-exorcist-c2"
+    ]
+  },
+  "loadout": [
+    {
+      "skillId": "exorcist-binding-seal",
+      "gems": [
+        "echo"
+      ]
+    },
+    {
+      "skillId": "priest-smite",
+      "gems": [
+        "renew"
+      ]
+    },
+    {
+      "skillId": "priest-mend",
+      "gems": [
+        "unison"
+      ]
+    },
+    null
+  ],
+  "ultimate": {
+    "skillId": "exorcist-great-exorcism",
+    "gems": [
+      "uplift"
+    ]
+  },
+  "planning": true,
+  "stats": {
+    "strength": 0,
+    "agility": 0,
+    "magic": 196,
+    "spirit": 0
+  },
+  "statMode": "pool",
+  "equipment": {
+    "weapon": "nightglass-staff",
+    "offhand": "",
+    "quiver": "",
+    "head": "wyrmskull-helm",
+    "torso": "frostmere-robe",
+    "feet": "aurelian-sabatons",
+    "amulet": "martyr-s-reliquary",
+    "ring1": "steadyhand-ring",
+    "ring2": "the-stopped-hour"
+  },
+  "statChoices": {
+    "node-hi-8152-4868": "magic",
+    "node-1542-0922": "magic",
+    "node-1460-0874": "magic",
+    "node-1350-0812": "magic",
+    "node-1242-0748": "magic",
+    "node-1064-0646": "magic",
+    "node-1376-1012": "magic",
+    "node-hi-6454-5722": "magic",
+    "node-1136-1146": "magic",
+    "node-1375-1280": "magic",
+    "node-1460-1414": "magic",
+    "node-1534-1555": "magic",
+    "node-1609-1696": "magic",
+    "node-1768-1690": "magic",
+    "node-hi-9634-8422": "magic",
+    "node-hi-9634-9053": "magic",
+    "node-hi-10428-8450": "magic",
+    "node-2245-1696": "magic",
+    "node-hi-11594-7771": "magic",
+    "node-2394-1414": "magic",
+    "node-2479-1280": "magic",
+    "node-hi-7654-9150": "magic",
+    "node-hi-9634-9682": "magic",
+    "node-1928-2140": "magic",
+    "node-1880-2078": "magic",
+    "node-2563-1144": "magic",
+    "node-2479-1010": "magic",
+    "node-2394-0874": "magic",
+    "node-2353-0898": "magic"
+  }
+}

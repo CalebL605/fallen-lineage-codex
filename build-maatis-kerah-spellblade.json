@@ -1,0 +1,187 @@
+{
+  "version": 2,
+  "name": "Maatis / Kerah — Mirrorblade",
+  "notes": "Magic-scaling sword attacks through Kerah, guaranteed-next-hit crits, Shield protection and 15% Even Scales transfers.\nPlay: Prelude opens with Arcane Guard, paying its Energy cost and starting its cooldown. Spellstrike prepares a critical next hit; Shield supports Guarded Strike. Use the first Stance Shift for the free action and 2 Energy from Both Hands. Follow a setup skill with Attack or Blink Strike; an Attack crit can return 1 Energy through Arcane Momentum, once a round.\nLimits: Kerah makes Attack and skills use your highest stat. Magic is kept highest, so no scaling gems are needed. Physical sword hits remain physical damage. Killing Edge boosts critical-hit damage and suppresses Bleed, Burn and Poison. This build uses Vulnerable, Shock and protection; do not add a damage-over-time plan without replacing that Keystone.\nProgression: Choose Warrior and Scholar, invest in Magic, and use Kerah to scale your early Attack and Warrior skills. Take Sellsword, finish Both Hands, then unlock Spellblade through the Lawful path.",
+  "character": {
+    "race": "maatis",
+    "lineage": "kerah",
+    "origin": "scholar",
+    "base": "warrior",
+    "level": 70,
+    "superStage": 3,
+    "ultraStage": 3,
+    "gemcutter": 5
+  },
+  "general": [
+    "node-1700-1016",
+    "node-hi-8152-4868",
+    "node-1542-0922",
+    "node-1460-0874",
+    "node-1350-0812",
+    "node-1242-0748",
+    "node-1064-0646",
+    "node-1130-0530",
+    "node-1200-0414",
+    "node-1559-1013",
+    "node-1491-1015",
+    "node-1527-1076",
+    "node-0999-0609",
+    "node-hi-4539-3369",
+    "node-0833-0715",
+    "node-1376-1012",
+    "node-hi-6454-5722",
+    "node-1375-1280",
+    "node-1460-1414",
+    "node-1534-1555",
+    "node-1609-1696",
+    "node-1768-1690",
+    "node-hi-9634-8422",
+    "node-hi-9634-9053",
+    "node-1865-1772",
+    "node-1807-1825",
+    "node-1759-1843",
+    "node-video-8812-9484",
+    "node-1713-1939",
+    "node-1695-1877",
+    "node-1645-1863",
+    "node-1681-1837",
+    "node-hi-10428-8450",
+    "node-2245-1696",
+    "node-hi-11594-7771",
+    "node-2394-1414",
+    "node-2479-1280",
+    "node-2425-1207",
+    "node-2412-1280",
+    "node-1820-1613",
+    "node-1525-0835",
+    "node-1596-0834",
+    "node-1136-1146",
+    "node-1143-1099",
+    "node-1099-1097",
+    "node-1055-1093",
+    "node-1006-1094",
+    "node-2323-1830",
+    "node-2425-2008",
+    "node-2463-2071",
+    "node-2397-2163",
+    "node-2362-2240",
+    "node-2563-1144",
+    "node-2479-1010",
+    "node-2394-0874",
+    "node-2353-0898",
+    "node-2281-0869",
+    "node-hi-13593-5722",
+    "node-2785-1212",
+    "node-2850-1233",
+    "node-2312-1366",
+    "node-2228-1318",
+    "node-2232-1407",
+    "node-2255-1463",
+    "node-2285-1497",
+    "node-1629-0893",
+    "node-1679-0825",
+    "node-hi-8776-4330",
+    "node-hi-12556-10789",
+    "node-hi-8619-9170"
+  ],
+  "super": {
+    "classId": "super-sellsword",
+    "nodes": [
+      "super-sellsword-c1",
+      "super-sellsword-c2",
+      "super-sellsword-c3",
+      "super-sellsword-c4",
+      "super-sellsword-r1",
+      "super-sellsword-r2"
+    ]
+  },
+  "ultra": {
+    "classId": "ultra-spellblade",
+    "nodes": [
+      "ultra-spellblade-l1",
+      "ultra-spellblade-l2",
+      "ultra-spellblade-l3",
+      "ultra-spellblade-l4",
+      "ultra-spellblade-c1",
+      "ultra-spellblade-c2"
+    ]
+  },
+  "loadout": [
+    {
+      "skillId": "sellsword-stance-shift",
+      "gems": []
+    },
+    {
+      "skillId": "spellblade-blink-strike",
+      "gems": [
+        "echo",
+        "renew"
+      ]
+    },
+    {
+      "skillId": "spellblade-arcane-guard",
+      "gems": [
+        "prelude"
+      ]
+    },
+    null
+  ],
+  "ultimate": {
+    "skillId": "spellblade-sword-storm",
+    "gems": [
+      "uplift"
+    ]
+  },
+  "planning": true,
+  "stats": {
+    "strength": 0,
+    "agility": 0,
+    "magic": 200,
+    "spirit": 0
+  },
+  "statMode": "pool",
+  "equipment": {
+    "weapon": "the-thorn",
+    "offhand": "",
+    "quiver": "",
+    "head": "astren-hat",
+    "torso": "stormmantle",
+    "feet": "aurelian-sabatons",
+    "amulet": "banneret-s-chain",
+    "ring1": "palace-guard-ring",
+    "ring2": "the-stopped-hour"
+  },
+  "statChoices": {
+    "node-hi-8152-4868": "magic",
+    "node-1542-0922": "magic",
+    "node-1460-0874": "magic",
+    "node-1350-0812": "magic",
+    "node-1242-0748": "magic",
+    "node-1064-0646": "magic",
+    "node-1130-0530": "magic",
+    "node-1376-1012": "magic",
+    "node-hi-6454-5722": "magic",
+    "node-1375-1280": "magic",
+    "node-1460-1414": "magic",
+    "node-1534-1555": "magic",
+    "node-1609-1696": "magic",
+    "node-1768-1690": "magic",
+    "node-hi-9634-8422": "magic",
+    "node-hi-9634-9053": "magic",
+    "node-hi-10428-8450": "magic",
+    "node-2245-1696": "magic",
+    "node-hi-11594-7771": "magic",
+    "node-2394-1414": "magic",
+    "node-2479-1280": "magic",
+    "node-1136-1146": "magic",
+    "node-2323-1830": "magic",
+    "node-2425-2008": "magic",
+    "node-2563-1144": "magic",
+    "node-2479-1010": "magic",
+    "node-2394-0874": "magic",
+    "node-2353-0898": "magic",
+    "node-hi-13593-5722": "magic",
+    "node-2312-1366": "magic",
+    "node-2228-1318": "magic"
+  }
+}

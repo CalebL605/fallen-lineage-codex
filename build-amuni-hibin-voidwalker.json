@@ -1,0 +1,184 @@
+{
+  "version": 2,
+  "name": "Amuni / Hibin — Hidden Executioner",
+  "notes": "Native-Agility Assassin into Voidwalker, emphasizing Hidden damage, critical damage and Marked targets.\nPlay: Use Mark for Death on the priority enemy to establish Marked, Curse and the Super-tree Vulnerable effect while gaining Hidden. Attack from Hidden with Rift Step; Nova trades hit Power and an extra Energy for group coverage. Echo repeats it next turn.\nLimits: Killing Edge is intentional here: the final kit uses Shadow/Physical hits, Marked, Curse and Vulnerable rather than a Bleed/Burn/Poison engine. Do not add Assassin Envenom, poison/bleed weapons or a poison pet while retaining Killing Edge; those applications would be suppressed.\nProgression: Use Twin Cut for early progression, then add Mark for Death and Execute. Take Killing Edge only after transitioning away from relying on Bleed or Poison.",
+  "character": {
+    "race": "amuni",
+    "lineage": "hibin",
+    "origin": "hunter",
+    "base": "rogue",
+    "level": 70,
+    "superStage": 3,
+    "ultraStage": 3,
+    "gemcutter": 5
+  },
+  "general": [
+    "node-1928-0882",
+    "node-hi-9633-3952",
+    "node-hi-9633-3502",
+    "node-hi-9633-3023",
+    "node-hi-8839-2995",
+    "node-1609-0594",
+    "node-1531-0458",
+    "node-1429-0282",
+    "node-hi-6563-1740",
+    "node-1200-0414",
+    "node-hi-10429-2995",
+    "node-2099-0505",
+    "node-2117-0439",
+    "node-2246-0594",
+    "node-2320-0734",
+    "node-2394-0874",
+    "node-2504-0812",
+    "node-2612-0748",
+    "node-2790-0646",
+    "node-2855-0609",
+    "node-2843-0497",
+    "node-2941-0561",
+    "node-1534-0734",
+    "node-1460-0874",
+    "node-hi-7284-4753",
+    "node-1491-1015",
+    "node-1559-1013",
+    "node-1527-1076",
+    "node-1865-0647",
+    "node-1831-0725",
+    "node-2237-0755",
+    "node-2281-0869",
+    "node-2353-0898",
+    "node-2343-0977",
+    "node-2671-0818",
+    "node-2717-0799",
+    "node-2757-0829",
+    "node-2183-0419",
+    "node-2067-0389",
+    "node-2479-1010",
+    "node-2563-1144",
+    "node-2479-1280",
+    "node-2425-1207",
+    "node-2412-1280",
+    "node-hi-13593-5722",
+    "node-2924-1144",
+    "node-2857-1055",
+    "node-2803-1059",
+    "node-2997-1145",
+    "node-3043-1043",
+    "node-1376-1012",
+    "node-hi-6454-5722",
+    "node-1136-1146",
+    "node-1143-1099",
+    "node-1099-1097",
+    "node-1055-1093",
+    "node-1006-1094",
+    "node-hi-6865-5653",
+    "node-1421-1159",
+    "node-1525-1191",
+    "node-1547-1289",
+    "node-1489-1279",
+    "node-2709-1103",
+    "node-2663-1105",
+    "node-2795-0847",
+    "node-2849-0859",
+    "node-hi-15218-6230",
+    "node-2367-1269",
+    "node-1375-1191",
+    "node-2807-1113"
+  ],
+  "super": {
+    "classId": "super-assassin",
+    "nodes": [
+      "super-assassin-l1",
+      "super-assassin-l2",
+      "super-assassin-l3",
+      "super-assassin-l4",
+      "super-assassin-c1",
+      "super-assassin-c2"
+    ]
+  },
+  "ultra": {
+    "classId": "ultra-voidwalker",
+    "nodes": [
+      "ultra-voidwalker-l1",
+      "ultra-voidwalker-l2",
+      "ultra-voidwalker-l3",
+      "ultra-voidwalker-l4",
+      "ultra-voidwalker-c1",
+      "ultra-voidwalker-c2"
+    ]
+  },
+  "loadout": [
+    {
+      "skillId": "voidwalker-rift-step",
+      "gems": [
+        "nova",
+        "echo"
+      ]
+    },
+    {
+      "skillId": "assassin-mark-for-death",
+      "gems": [
+        "contagion"
+      ]
+    },
+    {
+      "skillId": "assassin-execute",
+      "gems": [
+        "momentum"
+      ]
+    },
+    null
+  ],
+  "ultimate": {
+    "skillId": "voidwalker-the-collapse",
+    "gems": [
+      "uplift"
+    ]
+  },
+  "planning": true,
+  "stats": {
+    "strength": 0,
+    "agility": 190,
+    "magic": 0,
+    "spirit": 0
+  },
+  "statMode": "pool",
+  "equipment": {
+    "weapon": "nightwhisper-dagger",
+    "offhand": "blademaster-s-dagger",
+    "quiver": "",
+    "head": "hawk-rider-s-helm",
+    "torso": "deshret",
+    "feet": "aurelian-sabatons",
+    "amulet": "huntsman-s-medallion",
+    "ring1": "quickdraw-ring",
+    "ring2": "windstep-ring"
+  },
+  "statChoices": {
+    "node-hi-9633-3952": "agility",
+    "node-hi-9633-3502": "agility",
+    "node-hi-9633-3023": "agility",
+    "node-hi-8839-2995": "agility",
+    "node-1609-0594": "agility",
+    "node-1531-0458": "agility",
+    "node-1429-0282": "agility",
+    "node-hi-6563-1740": "agility",
+    "node-hi-10429-2995": "agility",
+    "node-2246-0594": "agility",
+    "node-2320-0734": "agility",
+    "node-2394-0874": "agility",
+    "node-2504-0812": "agility",
+    "node-2612-0748": "agility",
+    "node-2790-0646": "agility",
+    "node-1534-0734": "agility",
+    "node-1460-0874": "agility",
+    "node-2353-0898": "agility",
+    "node-2479-1010": "agility",
+    "node-2563-1144": "agility",
+    "node-2479-1280": "agility",
+    "node-hi-13593-5722": "agility",
+    "node-2924-1144": "agility",
+    "node-1376-1012": "agility",
+    "node-hi-6454-5722": "agility",
+    "node-1136-1146": "agility"
+  }
+}
