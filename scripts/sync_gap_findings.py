@@ -162,8 +162,8 @@ for entry in entries:
 template=next(e for e in entries if e.get('name')=='Glacier Ring')
 for item in new_gear:
     entries=[e for e in entries if e.get('name')!=item['name']]
-    e=dict(template);e.update(name=item['name'],url='equipment.html#gear-'+item['id'],text=pages['equipment.html'].find('article',attrs={'data-name':item['name']}).get_text(' ',strip=True));entries.append(e)
+    e=dict(template);e.update(name=item['name'],title=item['name']+' · '+item['rarity']+' '+item['slot'],url='equipment.html#gear-'+item['id'],text=pages['equipment.html'].find('article',attrs={'data-name':item['name']}).get_text(' ',strip=True));entries.append(e)
 write('site.js','const SEARCH_INDEX='+json.dumps(entries,ensure_ascii=False,separators=(',',':'))+';\n'+body)
 for f in ROOT.glob('*.html'):
-    text=re.sub(r'((?:tree-data\.js|site\.js)\?v=)[^"&]+',lambda m:m[1]+'20261217d',f.read_text(encoding='utf8'));f.write_text(text,encoding='utf8')
+    text=re.sub(r'((?:tree-data\.js|site\.js)\?v=)[^"&]+',lambda m:m[1]+'20261218a',f.read_text(encoding='utf8'));f.write_text(text,encoding='utf8')
 print(json.dumps({'resolvedRules':len(info['resolvedGaps']),'partialRequestsAnnotated':len(findings),'remainingRules':len(info['specificGaps']),'skillsWithTagGaps':len(info['skillTagCoverage']),'capturedEquipmentAdded':2}))
