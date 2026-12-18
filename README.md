@@ -65,6 +65,25 @@ third-party service. No feedback messages are sent as part of deployment checks.
 
 ## Editing and checks
 
+### Announcement review: December 17, 2026
+
+All announcement posts since the December 6 game-content update were reviewed
+in both odanos announcement channels. Four new Fallen Lineage posts were found:
+the December 9 Winterfeast patch, `WINTER`, `ONEMORE`, and the December 15
+development announcement. The server-wide channel had no newer posts.
+
+The Update Log includes the complete factual summaries. The home page and
+relevant reference pages reflect the announced event and fixes. Plans for a new
+Fallen Lineage are explicitly separate from the existing game's mechanics.
+The final bug patch was announced as planned; its release was not confirmed by
+any later announcement in the reviewed window. This was an announcement review,
+not a fresh audit of every tooltip or help thread.
+
+The structured facts and source-message links are in `announcements.json`.
+After editing that file, run `python scripts/sync_announcements.py` to refresh
+the summaries and search entries. The script uses only Python's standard
+library and preserves the saved build JSON files and existing reference data.
+
 Edit content and the matching search/reference data together. Some reference
 tables are embedded in JavaScript or HTML, so changing a JSON file alone may
 not update every displayed value. Keep source notes and uncertainty markers

@@ -1,0 +1,89 @@
+{
+  "review": {
+    "date": "2026-12-17",
+    "timezone": "America/New_York",
+    "since": "2026-12-06",
+    "gameContentBaseline": "2026-12-06",
+    "githubMigration": "2026-12-10",
+    "scope": "All announcement posts since the previous game-content update, in both the Fallen Lineage and server-wide announcement channels. Help threads and player discussions were outside this review.",
+    "channels": [
+      {"name": "Fallen Lineage announcements", "id": "1565152523348611072", "postsInWindow": 4, "latestPost": "2026-12-15T15:24:04.663Z", "olderBoundary": "2026-12-04"},
+      {"name": "Server-wide announcements", "id": "1545502106214211756", "postsInWindow": 0, "latestPost": "2026-12-03T20:41:12.618Z"}
+    ]
+  },
+  "posts": [
+    {
+      "id": "1580249885079507066",
+      "channel": "1565152523348611072",
+      "author": "path",
+      "publishedAt": "2026-12-09T15:48:52.226Z",
+      "title": "Winterfeast update",
+      "kind": "released-update",
+      "source": "https://discord.com/channels/1532411927891017839/1565152523348611072/1580249885079507066",
+      "content": [
+        "Winterfeast runs until January 10, 2027. The update adds six pets, one egg, twenty-one cosmetics, and seasonal town visuals and music.",
+        "Stables gain ten places per character slot.",
+        "Amulets and rings receive vanity slots. Auto salvage supports grades through Z.",
+        "Campfires request confirmation before continuing alone. Disconnected party members are shown as Away, and failed teleports retry."
+      ],
+      "fixes": [
+        "Arena coin rewards when defeating a saved fighter.",
+        "Stance Shift incorrectly ending the turn in PvP.",
+        "Defiance interactions with Stun, Asleep and Silence.",
+        "Hidden incorrectly ending partway through a multi-hit basic Attack.",
+        "Nightshade interacting with Witherwreath.",
+        "Lethal Dose interacting with a pet's Poison.",
+        "Slow and Juggernaut interacting with Blur and Mockery."
+      ],
+      "limits": [
+        "The announcement does not identify the six pets or the egg, their effects or drop rates, or the individual cosmetics.",
+        "The bug-fix list does not provide new numeric balance values or full trigger-order rules."
+      ]
+    },
+    {
+      "id": "1580250566851043379",
+      "channel": "1565152523348611072",
+      "author": "path",
+      "publishedAt": "2026-12-09T15:51:34.773Z",
+      "title": "WINTER code announcement",
+      "kind": "code",
+      "code": "WINTER",
+      "source": "https://discord.com/channels/1532411927891017839/1565152523348611072/1580250566851043379",
+      "limits": ["Rewards and expiry were not stated. Redemption has not been tested in this review."]
+    },
+    {
+      "id": "1580256102883397745",
+      "channel": "1565152523348611072",
+      "author": "path",
+      "publishedAt": "2026-12-09T16:13:34.666Z",
+      "title": "ONEMORE code announcement",
+      "kind": "code",
+      "code": "ONEMORE",
+      "source": "https://discord.com/channels/1532411927891017839/1565152523348611072/1580256102883397745",
+      "limits": ["Rewards and expiry were not stated. Redemption has not been tested in this review."]
+    },
+    {
+      "id": "1582417972981538917",
+      "channel": "1565152523348611072",
+      "author": "path",
+      "publishedAt": "2026-12-15T15:24:04.663Z",
+      "title": "Development ending after a planned final bug patch",
+      "kind": "development-status",
+      "source": "https://discord.com/channels/1532411927891017839/1565152523348611072/1582417972981538917",
+      "currentGame": [
+        "One final bug patch is planned for the existing Fallen Lineage. Development will then be discontinued.",
+        "The post gives no patch date, server-shutdown date, or release date for the replacement game. No subsequent announcement confirming the final patch was present at the December 17 review."
+      ],
+      "futureGame": [
+        "A new Fallen Lineage is planned alongside the separate project previously called Project A, now named Mysterium. The proposed changes are too fundamental to ship as an ordinary update to the existing game.",
+        "The new Fallen Lineage has two developers and is planned to have a semi-open testing phase before release.",
+        "Race and Lineage are planned to be simplified and uncoupled; Lineage might be removed. Direct-purchase choices are planned for players affected by paid-random-item restrictions.",
+        "Status effects and gear are planned to be rebuilt. The passive tree is intended to start smaller and expand through later updates.",
+        "The intended update cadence is every two weeks, with tester review. Completed updates may arrive earlier, and insufficiently polished updates may be delayed.",
+        "The new game is planned to replace the three-life system with optional Hardcore mode. Non-Hardcore characters would have no permadeath. Hardcore would have permanent death after one death, at most one Robux revival, and no character-restoration codes.",
+        "Broader gameplay changes are intended to improve replayability and reduce repetitive grinding. Players were invited to submit suggestions in forum threads."
+      ],
+      "limits": ["These are announced plans for the new game, not implemented changes to the existing game's races, lives, gear or tree."]
+    }
+  ]
+}
