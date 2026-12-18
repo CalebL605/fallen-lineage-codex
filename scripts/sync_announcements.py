@@ -9,7 +9,7 @@ import json
 import re
 
 ROOT = Path(__file__).resolve().parents[1]
-REVISION = '20261217a'
+REVISION = '20261217b'
 data = json.loads((ROOT / 'announcements.json').read_text(encoding='utf8'))
 posts = {p['kind']: p for p in data['posts'] if p['kind'] != 'code'}
 winter = posts['released-update']
@@ -53,14 +53,13 @@ def note(title, text):
 
 development = '<section class="reference-section update-entry" aria-labelledby="development-status"><div class="update-meta"><time datetime="2026-12-15">2026-12-15</time><span>Official development announcement</span></div><h2 id="development-status">Development ending after a planned final bug patch</h2><h3>The existing game</h3>' + bullets(status['currentGame']) + '<h3 id="next-fallen-lineage">Plans for the new Fallen Lineage</h3><p class="announcement-scope">The following changes concern a new game. They do not replace the current Codex mechanics or your saved builds.</p>' + bullets(status['futureGame']) + '</section>'
 winter_markup = '<section class="reference-section update-entry" aria-labelledby="winterfeast"><div class="update-meta"><time datetime="2026-12-09">2026-12-09</time><span>Official game update</span></div><h2 id="winterfeast">Winterfeast update</h2><h3>Content, capacity and quality of life</h3>' + bullets(winter['content']) + '<h3>Announced bug fixes</h3>' + bullets(winter['fixes']) + '<h3 id="winter-codes">December 9 codes</h3><table><thead><tr><th>Code</th><th>Announced</th><th>Verification</th></tr></thead><tbody>' + ''.join('<tr><td><code>' + esc(p['code']) + '</code></td><td>December 9, 2026</td><td>Officially announced; rewards, expiry and current redemption unverified.</td></tr>' for p in codes) + '</tbody></table><h3>Details the posts do not supply</h3>' + bullets(winter['limits']) + '</section>'
-coverage = '<aside class="announcement-note" aria-label="Announcement review coverage"><h2>Announcements checked through December 17</h2><p>Reviewed every announcement since the December 6 game-content update: four posts in Fallen Lineage announcements and no new posts in the server-wide channel. The December 10 GitHub migration did not add later game changes. Help threads were outside this review.</p><p>The latest detailed content patch found is December 9; the December 15 post announces a future final bug patch.</p><a href="announcements.json" download>Download the reviewed announcement facts</a></aside>'
 p = ROOT / 'updates.html'
 s = p.read_text(encoding='utf8')
 s = re.sub(r'<aside class="verification-notice".*?</aside>', '', s, flags=re.S)
 if 'href="#development-status"' not in s:
     s = s.replace('<nav class="page-jumps" aria-label="Game update dates">', '<nav class="page-jumps" aria-label="Game update dates"><a href="#development-status">December 15</a><a href="#winterfeast">December 9</a>')
 p.write_text(s, encoding='utf8')
-insert('updates.html', 'review', coverage + development + winter_markup, '<nav class="page-jumps"')
+insert('updates.html', 'review', development + winter_markup, '<nav class="page-jumps"')
 
 home = '<section class="announcement-home" aria-label="Latest game announcements"><div><span class="eyebrow">GAME STATUS · DECEMBER 15</span><h2>A final bug patch, then development ends.</h2><p>The developer plans to discontinue this version after one final bug patch. A new Fallen Lineage is planned alongside Mysterium. No patch date or shutdown date was announced.</p><a href="updates.html#development-status">Read the development announcement</a></div><div><span class="eyebrow">WINTERFEAST · DECEMBER 9</span><h2>The winter event runs until January 10.</h2><p>Six new pets, one egg and twenty-one cosmetics were announced, alongside vanity slots and gameplay fixes. The announced codes are <code>WINTER</code> and <code>ONEMORE</code>; current redemption is unverified.</p><a href="updates.html#winterfeast">See the winter update</a></div></section>'
 insert('index.html', 'latest', home, '<section class="overview-start">')
@@ -79,7 +78,7 @@ p = ROOT / 'pets.html'
 s = p.read_text(encoding='utf8').replace('Compare all fourteen pets and their documented effects before adding one to your build.', 'Compare fourteen documented pet profiles and the announced Winterfeast additions.')
 p.write_text(s, encoding='utf8')
 
-sources = '<section class="reference-section" aria-labelledby="announcement-coverage"><h2 id="announcement-coverage">December 17 announcement review</h2><p>Scope: every announcement from December 6 through December 17, 2026, in the game and server-wide announcement channels. Four new game posts were read; the server-wide channel has no post after December 3. This review does not claim to resolve all older tooltip gaps or to cover help threads.</p><p>Facts are written into the Update Log and relevant reference pages. The new-game plans are kept separate from current-game mechanics. Code rewards and current redemption, event pet details, and the final patch release remain unconfirmed by these posts.</p><ul>' + ''.join('<li><a href="' + esc(p['source']) + '" target="_blank" rel="noopener noreferrer">' + esc(p['publishedAt'][:10] + ' · ' + p['title']) + '</a></li>' for p in data['posts']) + '</ul><a href="announcements.json" download>Download the structured announcement review</a></section>'
+sources = '<section class="reference-section" aria-labelledby="announcement-coverage"><h2 id="announcement-coverage">Official game announcements</h2><p>Primary sources for the Winterfeast update, December codes and development announcement. See the <a href="updates.html">Update Log</a> for the game details.</p><ul>' + ''.join('<li><a href="' + esc(p['source']) + '" target="_blank" rel="noopener noreferrer">' + esc(p['publishedAt'][:10] + ' · ' + p['title']) + '</a></li>' for p in data['posts']) + '</ul></section>'
 insert('sources.html', 'coverage', sources, '</main>')
 
 css = '\n/* Reviewed announcement summaries. */\n.announcement-note{padding:24px;margin:28px 0;border:1px solid var(--line);border-left:3px solid var(--gold);border-radius:10px;background:var(--panel)}.announcement-note h2{font:1.45rem Georgia,serif;margin:0 0 12px}.announcement-note p{line-height:1.75;max-width:90ch}.announcement-note a,.announcement-home a{color:var(--teal)}.announcement-home{display:grid;grid-template-columns:1fr 1fr;gap:24px;margin:32px 0}.announcement-home>div{padding:28px;border:1px solid var(--line);border-radius:12px;background:var(--panel)}.announcement-home h2{font:1.7rem/1.25 Georgia,serif;margin:14px 0}.announcement-home p{line-height:1.8}.announcement-scope{padding:16px;border-left:3px solid var(--gold);background:var(--panel)}@media(max-width:760px){.announcement-home{grid-template-columns:1fr;gap:16px}.announcement-home>div,.announcement-note{padding:20px}}\n'
