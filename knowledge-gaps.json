@@ -3,255 +3,234 @@
   "specificGaps": [
     {
       "area": "Lineages",
-      "entry": "Apofar / Duatis",
-      "needed": "Full racial-ability variant and both stat bonuses.",
-      "status": "Missing"
-    },
-    {
-      "area": "Lineages",
-      "entry": "Apofar / Sebaun",
-      "needed": "Stat bonus. Weak for 1 turn is already documented.",
-      "status": "Missing"
-    },
-    {
-      "area": "Lineages",
-      "entry": "Selkar / Edfar",
-      "needed": "Stat bonus. Poison on melee attackers is already documented.",
-      "status": "Missing"
-    },
-    {
-      "area": "Lineages",
       "entry": "Selkar / Dendar",
-      "needed": "Whether it adds anything beyond Selkar’s base Poison spread; current text repeats the base effect.",
-      "status": "Unresolved distinction"
+      "needed": "A complete Dendar tooltip or reproducible comparison with the base ability is still needed.",
+      "status": "Unresolved distinction",
+      "known": "The newer Selkar lineage card still repeats the base Poison-spread description. No distinct additional effect was identified."
     },
     {
       "area": "Lineages",
       "entry": "Maatis / Kerah",
-      "needed": "Which scaling takes priority when highest-stat conversion is combined with a Scaling gem.",
-      "status": "Interaction unverified"
-    },
-    {
-      "area": "Super skills",
-      "entry": "Knight / Judgement",
-      "needed": "Oathbroken damage bonus: 30% versus 50%.",
-      "status": "Conflict"
-    },
-    {
-      "area": "Base skills",
-      "entry": "Archer / Pinning Shot",
-      "needed": "After consuming Slow: 3 Daze or direct 1-turn Stun.",
-      "status": "Conflict"
-    },
-    {
-      "area": "Skill unlocks",
-      "entry": "Druid",
-      "needed": "Which unlocks at 20 versus 30: Thornroot or Wild Growth.",
-      "status": "Conflict"
-    },
-    {
-      "area": "Skill unlocks",
-      "entry": "Ranger",
-      "needed": "Which unlocks at 20 versus 30: Call Hawk or Snare Trap.",
-      "status": "Conflict"
-    },
-    {
-      "area": "Statuses",
-      "entry": "Sentinel / Rallying",
-      "needed": "Complete effect, values, duration and application behavior. The skill names it without a full definition.",
-      "status": "Missing"
+      "needed": "Test one skill with and without a Scaling gem while a different stat is highest, keeping the rest of the build fixed.",
+      "status": "Interaction unverified",
+      "known": "Kerah’s highest-stat conversion and the Maatis redistribution are documented separately. No direct test of their priority against a Scaling gem was located."
     },
     {
       "area": "Statuses",
       "entry": "Frostbite",
-      "needed": "Full numerical tooltip, duration, stacking and exact Freeze-equivalent reaction/passive behavior. Only the Steadfast conversion is official; the located image was Shatter Point’s Freeze bonus.",
-      "status": "Missing tooltip"
+      "needed": "Exact numerical modifiers, duration, stacking and each Freeze-dependent reaction still need a complete tooltip or controlled test.",
+      "status": "Missing tooltip",
+      "known": "Players report that Frostbite preserves Freeze interactions without the turn skip. Those reports support a working interpretation, but none supplies the full status tooltip."
     },
     {
       "area": "Skill gems",
       "entry": "Crescendo",
-      "needed": "Gem category; whether repeated applications refresh, stack or create separate storage windows; what Echo/repeats do to the stored window.",
-      "status": "Partly documented"
-    },
-    {
-      "area": "Skill gems",
-      "entry": "Contagion",
-      "needed": "Whether 75% Power still applies; sources disagree or omit the Power modifier.",
-      "status": "Conflict"
+      "needed": "Refresh versus separate storage windows, and Echo/repeat ordering remain unverified.",
+      "status": "Category and base effect documented; interaction unverified",
+      "known": "The full gem capture identifies Payoff, 25% damage storage for 2 turns, an evenly split true-damage release and +1 cooldown. A player says procs stack, without a reproducible setup."
     },
     {
       "area": "Skill gems",
       "entry": "Momentum",
-      "needed": "Fit when a class node converts a formerly single-target skill into an area skill.",
-      "status": "Interaction unverified"
+      "needed": "Whether eligibility changes when a class node converts that skill to Area still needs a direct test.",
+      "status": "Interaction unverified",
+      "known": "The documented gem grants another action on a takedown once per round, adds 1 Energy cost and requires the skill’s own hit; Area skills are excluded."
     },
     {
       "area": "Skill gems",
       "entry": "Duplicate inventory copies",
-      "needed": "Whether one-skill assignment is per named gem type or per inventory copy. The announcement wording does not resolve this.",
-      "status": "Rule wording incomplete"
+      "needed": "Separate inventory copies have not been directly demonstrated; Scaling gems retain their documented exception.",
+      "status": "Player report; capture needed",
+      "known": "A December 1 help reply says the patch disallows duplicate named gems across a loadout. The planner already enforces that interpretation for non-Scaling gems."
     },
     {
       "area": "Scaling",
       "entry": "Bard healing / buffs / Shields",
-      "needed": "Exact numerical Spirit formulas for each affected buff and Shield.",
-      "status": "Formula missing"
+      "needed": "Exact Spirit coefficients for each healing, buff and Shield effect remain missing.",
+      "status": "Formula missing",
+      "known": "Spirit scaling is documented, but no per-skill numerical formula or controlled series of stat values was found."
     },
     {
       "area": "Ultra skills",
       "entry": "Full-Energy payment",
-      "needed": "Raised Energy-cap spending for every Ultra skill. Great Bear’s capture explicitly says Full; the other stored six-Energy entries need individual confirmation.",
-      "status": "Partial verification"
+      "needed": "The remaining Ultra skills still need individual captures and raised-cap tests; their older six-Energy entries remain draft values.",
+      "status": "Partial verification",
+      "known": "Complete skill captures explicitly show Full for Great Bear, Thousand Cuts and Hellgate. Player reports describe spending a raised full bar rather than a fixed 6."
     },
     {
       "area": "Ultra nodes",
       "entry": "Shapeshifter / left capstone name",
-      "needed": "Player text says Bear Within; the older draft says Beast Within. Takedown granting 2 Wildform is independently written, but the exact current name needs a tooltip.",
-      "status": "Name conflict"
+      "needed": "A readable capstone tooltip is needed to settle the name.",
+      "status": "Name conflict",
+      "known": "The newer fan card says Beast Within; the dated player transcription says Bear Within. Both describe 2 Wildform on a takedown."
     },
     {
       "area": "Ultra media",
       "entry": "Mistblade / Ashborn / Infernalist",
-      "needed": "Tooltip recordings were identified in Ultra Class info, but the media retrieval stalled before they could be transcribed. Their twelve positions per class still require reading from the recordings.",
-      "status": "Evidence located; not transcribed"
+      "needed": "Read and match every remaining node tooltip in the original recordings, especially the Ashborn and Infernalist branches.",
+      "status": "Evidence located; not transcribed",
+      "known": "New fan cards transcribe all twelve nodes for each class, matching the existing draft. That repetition alone is not independent verification. Mistblade Quick Hands and Shadow Clone were readable in its original recording; six Mistblade/Infernalist skill screenshots were also read."
     },
     {
       "area": "Ultra media",
       "entry": "Alchemist",
-      "needed": "A forwarded full-tree media post was identified. Its effects have not yet been read and matched to the twelve class positions.",
-      "status": "Evidence located; not transcribed"
+      "needed": "The forwarded full-tree media still needs its node tooltips read and matched to each position.",
+      "status": "Evidence located; not transcribed",
+      "known": "The newer fan card supplies twelve branch descriptions matching the existing draft, but no independently read complete node capture."
     },
     {
       "area": "Progression",
       "entry": "Neutral Super trial",
-      "needed": "Exact current alignment eligibility, including whether both alignment counters or only their difference matter, and how alignment orbs affect it.",
-      "status": "Conflicting instructions"
+      "needed": "The current Portal eligibility tooltip and alignment-orb behavior still need direct verification.",
+      "status": "Conflicting instructions",
+      "known": "A dated help reply recommends at least 20 points on both sides while remaining Neutral. Other 50-on-both-sides replies concern an Ultra, not a Super, and cannot establish this requirement."
     },
     {
       "area": "Progression",
       "entry": "Lost Lands stages 1–3",
-      "needed": "Exact Oath names and counts for each stage, beyond the confirmed Watchtower/class/skill unlock order.",
-      "status": "Requirements incomplete"
+      "needed": "Canonical Oath names and the exact requirements on every intermediate gate remain untranscribed.",
+      "status": "Requirements incomplete",
+      "known": "Players consistently distinguish Seals from towers/outposts and Oaths from keeps. Reports describe 2 Seals for Palace Gate and 3 Oaths/3 Crown pieces before Crownforge and The Throne. One stage-2 screenshot shows an Oaths 1/2 gate, so requirements are incremental."
     },
     {
       "area": "Maps",
       "entry": "Coast / Moon Isle",
-      "needed": "Canonical full map names, each individual recommended level band, boss/secret-boss roster and complete rewards.",
-      "status": "Partial documentation"
+      "needed": "Full map names, individual level bands, the complete boss roster and every reward pool still need captures.",
+      "status": "Partial documentation",
+      "known": "The Coast victory screenshot identifies Mehira “The Siren” and shows Mehit. Players identify Zefet as the Moon Isle secret boss. Only the Coast boss has been read directly in a capture."
     },
     {
       "area": "Equipment",
       "entry": "Twenty gear items / four Mythic",
-      "needed": "Complete item-name roster, slots, unique effects, all stat ranges, equip levels and drop sources. Two captured amulets do not establish the full roster.",
-      "status": "Incomplete roster"
+      "needed": "The complete twenty-item/four-Mythic roster, remaining rolls and drop sources are still missing.",
+      "status": "Incomplete roster",
+      "known": "The Last Shell and The Last Light were already captured. Mehit is now added with its Tier 5 ranges and two fixed Slow-related effects."
     },
     {
       "area": "Equipment",
       "entry": "Six Mythic items in the earlier addition",
-      "needed": "Complete item-name roster, unique effects, stat ranges and drops.",
-      "status": "Incomplete roster"
+      "needed": "A complete named roster with item tooltips and drop attribution is still needed.",
+      "status": "Incomplete roster",
+      "known": "The announcement confirms the six-item addition; player drop lists do not reliably identify which six belong to that update."
     },
     {
       "area": "Equipment",
       "entry": "Tier 5 / Tier 6 upgrades",
-      "needed": "Material and gold costs, grade/tier stat ranges and affix pools for each item type.",
-      "status": "Incomplete tables"
+      "needed": "Costs for other items/rarities, Tier 4→5, complete roll ranges and affix pools remain unverified.",
+      "status": "Incomplete tables",
+      "known": "A captured Glacier Ring Tier 5→6 preview costs 1,400 Kesbet, 157,500 Gold and 1,152 Iron. It raises that copy’s HP from 23.2 to 26.1 and equip level from 46 to 56. This is one item example, not a universal cost."
     },
     {
       "area": "Drops",
       "entry": "Secret bosses / Mythic rolls",
-      "needed": "Measured or authoritative per-land spawn/drop chances, item-specific probabilities and exclusivity. Community percentages are not measured rates.",
-      "status": "Unverified rates"
+      "needed": "Measured per-land spawn/drop rates, item-specific probabilities and exclusivity remain unknown.",
+      "status": "Unverified rates",
+      "known": "Actual drops establish some possible rewards, but not their probability or exclusivity. Community percentage claims have no sample sizes or authoritative table."
     },
     {
       "area": "Pets",
       "entry": "Egg and map pools",
-      "needed": "Complete current egg sources, pool membership and roll chances for the two additional lands.",
-      "status": "Incomplete tables"
+      "needed": "The report needs capture confirmation; complete pet membership, individual new-pet effects and roll chances remain missing.",
+      "status": "Incomplete tables",
+      "known": "A December 10 player report places Forest Eggs in Forest, Peaks and Coast, and Grave Eggs in the other areas. Winterfeast officially adds Frost Eggs and six new pets."
     },
     {
       "area": "Combat interactions",
       "entry": "Hidden / multi-hit actions",
-      "needed": "Exactly when Hidden is consumed within a multi-hit move and how that affects subsequent hits.",
-      "status": "Not directly tested"
+      "needed": "A controlled multi-hit recording is still required for subsequent-hit crit and damage behavior.",
+      "status": "Not directly tested",
+      "known": "The December 9 announcement fixes Hidden consumption on basic Attack. It does not specify consumption between the hits of every skill."
     },
     {
       "area": "Combat interactions",
       "entry": "Bleed / Rupture healing",
-      "needed": "Which Bleed-specific healing and lifesteal triggers count Rupture, and the exact reaction/trigger order.",
-      "status": "Not directly tested"
+      "needed": "Test the named healing passives separately and capture reaction/lifesteal ordering.",
+      "status": "Not directly tested",
+      "known": "Players report that Rupture can lifesteal, while the tree’s Bleed-specific 25% healing requires ordinary Bleed. One report is explicitly hearsay, so this is not a verified rule."
     },
     {
       "area": "Combat interactions",
       "entry": "Triggered-status chains",
-      "needed": "Precise order and stacking when several tree, race, gear and gem triggers happen in the same move. The three-link limit alone does not establish every ordering.",
-      "status": "Not directly tested"
+      "needed": "Order and stacking among tree, race, equipment and gem triggers still require direct tests.",
+      "status": "Not directly tested",
+      "known": "The official three-link trigger-chain limit is documented. No authoritative ordering table or controlled same-move experiment was found."
     },
     {
       "area": "Build recommendations",
       "entry": "Current performance",
-      "needed": "Current Arena/endgame performance, gear alternatives and optimal six-point splits are not combat-tested for every class. Suggestions remain community references.",
-      "status": "Not benchmarked"
+      "needed": "Comparable current Arena/endgame benchmarks, gear alternatives and six-point splits remain untested for most classes.",
+      "status": "Not benchmarked",
+      "known": "Dated community Tower clears and build reports exist, but equipment, patch state and test conditions vary. They support examples, not optimal rankings for all 54 Ultras."
     },
     {
       "area": "Fight-start effects",
       "entry": "Osiran / Gaab",
-      "needed": "Exact additional fight-start effect and numerical values. Existing rescue/revival effects are documented; the announcement does not specify each opening effect.",
-      "status": "Not transcribed"
+      "needed": "A complete opening-effect tooltip or controlled fight-start recording is still needed; do not substitute the revival/rescue value.",
+      "status": "Not transcribed",
+      "known": "The announcement enables fight-start lineage effects, but supplies no individual numbers. Search results mostly repeat the already documented revival/rescue effect."
     },
     {
       "area": "Fight-start effects",
       "entry": "Osiran / Bigga",
-      "needed": "Exact additional fight-start effect and numerical values. Existing rescue/revival effects are documented; the announcement does not specify each opening effect.",
-      "status": "Not transcribed"
+      "needed": "A complete opening-effect tooltip or controlled fight-start recording is still needed; do not substitute the revival/rescue value.",
+      "status": "Not transcribed",
+      "known": "The announcement enables fight-start lineage effects, but supplies no individual numbers. Search results mostly repeat the already documented revival/rescue effect."
     },
     {
       "area": "Fight-start effects",
       "entry": "Osiran / Jedu",
-      "needed": "Exact additional fight-start effect and numerical values. Existing rescue/revival effects are documented; the announcement does not specify each opening effect.",
-      "status": "Not transcribed"
+      "needed": "A complete opening-effect tooltip or controlled fight-start recording is still needed; do not substitute the revival/rescue value.",
+      "status": "Not transcribed",
+      "known": "The announcement enables fight-start lineage effects, but supplies no individual numbers. Search results mostly repeat the already documented revival/rescue effect."
     },
     {
       "area": "Fight-start effects",
       "entry": "Osiran / Oseron",
-      "needed": "Exact additional fight-start effect and numerical values. Existing rescue/revival effects are documented; the announcement does not specify each opening effect.",
-      "status": "Not transcribed"
+      "needed": "A complete opening-effect tooltip or controlled fight-start recording is still needed; do not substitute the revival/rescue value.",
+      "status": "Player report; capture needed",
+      "known": "Multiple December 4–5 player replies report 10% lifesteal from fight start and 20% after Return. The opening value lacks a complete lineage tooltip."
     },
     {
       "area": "Fight-start effects",
       "entry": "Osiran / Abdu",
-      "needed": "Exact additional fight-start effect and numerical values. Existing rescue/revival effects are documented; the announcement does not specify each opening effect.",
-      "status": "Not transcribed"
+      "needed": "A complete opening-effect tooltip or controlled fight-start recording is still needed; do not substitute the revival/rescue value.",
+      "status": "Not transcribed",
+      "known": "The announcement enables fight-start lineage effects, but supplies no individual numbers. Search results mostly repeat the already documented revival/rescue effect."
     },
     {
       "area": "Fight-start effects",
       "entry": "Neftis / Deshan",
-      "needed": "Exact additional fight-start effect and numerical values. Existing rescue/revival effects are documented; the announcement does not specify each opening effect.",
-      "status": "Not transcribed"
+      "needed": "A complete opening-effect tooltip or controlled fight-start recording is still needed; do not substitute the revival/rescue value.",
+      "status": "Not transcribed",
+      "known": "The announcement enables fight-start lineage effects, but supplies no individual numbers. Search results mostly repeat the already documented revival/rescue effect."
     },
     {
       "area": "Fight-start effects",
       "entry": "Neftis / Seperu",
-      "needed": "Exact additional fight-start effect and numerical values. Existing rescue/revival effects are documented; the announcement does not specify each opening effect.",
-      "status": "Not transcribed"
+      "needed": "A complete opening-effect tooltip or controlled fight-start recording is still needed; do not substitute the revival/rescue value.",
+      "status": "Not transcribed",
+      "known": "The announcement enables fight-start lineage effects, but supplies no individual numbers. Search results mostly repeat the already documented revival/rescue effect."
     },
     {
       "area": "Fight-start effects",
       "entry": "Neftis / Diosa",
-      "needed": "Exact additional fight-start effect and numerical values. Existing rescue/revival effects are documented; the announcement does not specify each opening effect.",
-      "status": "Not transcribed"
+      "needed": "A complete opening-effect tooltip or controlled fight-start recording is still needed; do not substitute the revival/rescue value.",
+      "status": "Not transcribed",
+      "known": "The announcement enables fight-start lineage effects, but supplies no individual numbers. Search results mostly repeat the already documented revival/rescue effect."
     },
     {
       "area": "Fight-start effects",
       "entry": "Neftis / Memphet",
-      "needed": "Exact additional fight-start effect and numerical values. Existing rescue/revival effects are documented; the announcement does not specify each opening effect.",
-      "status": "Not transcribed"
+      "needed": "A complete opening-effect tooltip or controlled fight-start recording is still needed; do not substitute the revival/rescue value.",
+      "status": "Player report; capture needed",
+      "known": "A December 6 build guide describes Memphet as guaranteeing a turn-1 crit. It does not supply the full opening tooltip or precise consumption rules."
     },
     {
       "area": "Fight-start effects",
       "entry": "Neftis / Nebhet",
-      "needed": "Exact additional fight-start effect and numerical values. Existing rescue/revival effects are documented; the announcement does not specify each opening effect.",
-      "status": "Not transcribed"
+      "needed": "A complete opening-effect tooltip or controlled fight-start recording is still needed; do not substitute the revival/rescue value.",
+      "status": "Not transcribed",
+      "known": "The announcement enables fight-start lineage effects, but supplies no individual numbers. Search results mostly repeat the already documented revival/rescue effect."
     }
   ],
   "nodePositions": [
@@ -4263,27 +4242,9 @@
     {
       "className": "Mistblade",
       "classId": "ultra-mistblade",
-      "slot": "c2",
-      "tier": "NOTABLE",
-      "name": "Quick Hands",
-      "status": "unverified-draft",
-      "needed": "Confirm the current node name and full effect, including values, conditions and duration."
-    },
-    {
-      "className": "Mistblade",
-      "classId": "ultra-mistblade",
       "slot": "c3",
       "tier": "SMALL",
       "name": "C3",
-      "status": "unverified-draft",
-      "needed": "Confirm the current node name and full effect, including values, conditions and duration."
-    },
-    {
-      "className": "Mistblade",
-      "classId": "ultra-mistblade",
-      "slot": "c4",
-      "tier": "CAPSTONE",
-      "name": "Shadow Clone",
       "status": "unverified-draft",
       "needed": "Confirm the current node name and full effect, including values, conditions and duration."
     },
@@ -5866,18 +5827,6 @@
       ]
     },
     {
-      "className": "Archer",
-      "skill": "Pinning Shot",
-      "unrecordedTags": [
-        "allAllies",
-        "area",
-        "combo",
-        "control",
-        "once",
-        "song"
-      ]
-    },
-    {
       "className": "Knight",
       "skill": "Vow of Protection",
       "unrecordedTags": [
@@ -5886,19 +5835,6 @@
         "combo",
         "control",
         "debuff",
-        "once",
-        "projectile",
-        "song"
-      ]
-    },
-    {
-      "className": "Knight",
-      "skill": "Judgement",
-      "unrecordedTags": [
-        "allAllies",
-        "area",
-        "combo",
-        "control",
         "once",
         "projectile",
         "song"
@@ -6109,18 +6045,6 @@
         "area",
         "combo",
         "control",
-        "once",
-        "projectile",
-        "song"
-      ]
-    },
-    {
-      "className": "Sentinel",
-      "skill": "Shield Wall",
-      "unrecordedTags": [
-        "combo",
-        "control",
-        "debuff",
         "once",
         "projectile",
         "song"
@@ -7656,43 +7580,6 @@
       ]
     },
     {
-      "className": "Infernalist",
-      "skill": "Hellbrand",
-      "unrecordedTags": [
-        "allAllies",
-        "area",
-        "combo",
-        "control",
-        "once",
-        "projectile",
-        "song"
-      ]
-    },
-    {
-      "className": "Infernalist",
-      "skill": "Soul Pyre",
-      "unrecordedTags": [
-        "allAllies",
-        "combo",
-        "control",
-        "once",
-        "projectile",
-        "song"
-      ]
-    },
-    {
-      "className": "Infernalist",
-      "skill": "Hellgate",
-      "unrecordedTags": [
-        "allAllies",
-        "combo",
-        "control",
-        "once",
-        "projectile",
-        "song"
-      ]
-    },
-    {
       "className": "Blade Dancer",
       "skill": "Veil Cut",
       "unrecordedTags": [
@@ -7799,42 +7686,6 @@
       "unrecordedTags": [
         "allAllies",
         "combo",
-        "control",
-        "once",
-        "projectile",
-        "song"
-      ]
-    },
-    {
-      "className": "Mistblade",
-      "skill": "Chain Dart",
-      "unrecordedTags": [
-        "allAllies",
-        "area",
-        "combo",
-        "control",
-        "once",
-        "song"
-      ]
-    },
-    {
-      "className": "Mistblade",
-      "skill": "Substitution",
-      "unrecordedTags": [
-        "allAllies",
-        "area",
-        "combo",
-        "control",
-        "debuff",
-        "projectile",
-        "song"
-      ]
-    },
-    {
-      "className": "Mistblade",
-      "skill": "Thousand Cuts",
-      "unrecordedTags": [
-        "allAllies",
         "control",
         "once",
         "projectile",
@@ -8376,7 +8227,110 @@
         "projectile",
         "song"
       ]
+    },
+    {
+      "className": "Mistblade",
+      "skill": "Chain Dart",
+      "unrecordedTags": [
+        "control"
+      ]
     }
   ],
-  "meaning": "A draft value is not an empty value, but it lacks independent support. Captures and dated player transcriptions are distinguished from current live verification."
+  "meaning": "A draft value is not an empty value, but it lacks independent support. Captures and dated player transcriptions are distinguished from current live verification.",
+  "resolvedGaps": [
+    {
+      "entry": "Apofar / Duatis",
+      "answer": "+10% Strength and +10% Spirit. After your Attack or skill hits, the enemy with the least HP takes 20% of that damage as shadow damage. If it goes down, the next enemy takes that damage too.",
+      "evidence": "The Devour variant is visible in a December 11 player screenshot; the complete stat bonuses are listed in the community lineage table.",
+      "sourceKeys": [
+        "apofar",
+        "duatisCapture"
+      ]
+    },
+    {
+      "entry": "Apofar / Sebaun",
+      "answer": "+10% Strength. Devour deals its usual 15% shadow follow-up to the enemy with the least HP and gives that enemy Weak for 1 turn.",
+      "evidence": "Community lineage table and December 9 tooltip screenshot.",
+      "sourceKeys": [
+        "apofar",
+        "sebaunCapture"
+      ]
+    },
+    {
+      "entry": "Selkar / Edfar",
+      "answer": "+5% max HP. Melee attackers get 1 Poison.",
+      "evidence": "December 4 lineage screenshot shows Edfar, Common 60%, and +5% max HP.",
+      "sourceKeys": [
+        "edfar"
+      ]
+    },
+    {
+      "entry": "Knight / Judgement",
+      "answer": "Deals 50% more damage against Oathbroken, then gives Blind for 1 turn. Costs 3 Energy; cooldown 2; single target. Explicit tags: Melee, Cooldown.",
+      "evidence": "Original skill screenshot attached to the Knight card on December 1. Its displayed damage is a character value, not a new base-damage constant.",
+      "sourceKeys": [
+        "judgement"
+      ]
+    },
+    {
+      "entry": "Archer / Pinning Shot",
+      "answer": "A target with Slow loses Slow and gets Stun for 1 turn. Otherwise it gets Slow for 2 turns. Costs 1 Energy; cooldown 0; single target. Explicit tags: Projectile, Combo.",
+      "evidence": "Original skill screenshot attached November 29. Its displayed scaling percentage is character-dependent.",
+      "sourceKeys": [
+        "pinning"
+      ]
+    },
+    {
+      "entry": "Druid",
+      "answer": "Wild Growth unlocks at level 20; Thornroot unlocks at level 30.",
+      "evidence": "The community class card labels each skill and its attached screenshot. Druid is Neutral; the card's Chaotic heading is an editorial error.",
+      "sourceKeys": [
+        "druid"
+      ]
+    },
+    {
+      "entry": "Ranger",
+      "answer": "Snare Trap unlocks at level 20; Call Hawk unlocks at level 30.",
+      "evidence": "The community class card labels each skill and its attached screenshot.",
+      "sourceKeys": [
+        "ranger"
+      ]
+    },
+    {
+      "entry": "Sentinel / Rallying",
+      "answer": "Enemies attack this fighter twice as often. Shield Wall gives the caster Rallying for 2 turns, and gives the caster and every ally Fortify for 2 turns. Shield Wall costs 2 Energy and has a 4-turn cooldown. Explicit tags: Warcry, Allies, Cooldown.",
+      "evidence": "Complete Rallying status screenshot and Shield Wall skill screenshot.",
+      "sourceKeys": [
+        "rallying",
+        "shieldWall"
+      ]
+    },
+    {
+      "entry": "Contagion",
+      "answer": "The captured gem tooltip lists Spread, without a 75% Power modifier: the skill's statuses spread to every enemy once per hit, regardless of the number of enemies hit. Category: Payoff.",
+      "evidence": "Complete gem screenshot attached December 4. The community restriction says it cannot go on a skill giving a control status; Area and Combo exclusions from the older draft are not supported by that reference.",
+      "sourceKeys": [
+        "contagion"
+      ]
+    }
+  ],
+  "sources": {
+    "apofar": "https://trello.com/c/e4EPgaB4/250-apofar-0125",
+    "duatisCapture": "https://discord.com/channels/1532411927891017839/1580407680303108257/1580948896828629204",
+    "sebaunCapture": "https://discord.com/channels/1532411927891017839/1580407680303108257/1580407960713171097",
+    "edfar": "https://discord.com/channels/1532411927891017839/1576539088045998141/1578470894055981156",
+    "judgement": "https://trello.com/c/S35iiRcD/193-knight-orderly",
+    "pinning": "https://trello.com/c/R8cws0VC/100-archer",
+    "druid": "https://trello.com/c/PfniXdf6/177-druid-neutral",
+    "ranger": "https://trello.com/c/RX6D9vzA/150-ranger-neutral",
+    "rallying": "https://trello.com/c/U5LGs4MZ/254-rallying",
+    "shieldWall": "https://trello.com/c/1144o5eD/167-sentinel-orderly",
+    "crescendo": "https://trello.com/c/29kNjPKA/257-crescendo",
+    "contagion": "https://trello.com/c/7sJc1sNP/258-contagion",
+    "mistblade": "https://trello.com/c/dXTA2hFz/278-mistblade-orderly",
+    "infernalist": "https://trello.com/c/ouenPMAv/285-infernalist-chaotic",
+    "coastGear": "https://discord.com/channels/1532411927891017839/1565152535348510923/1578255117591773347",
+    "upgradeExample": "https://discord.com/channels/1532411927891017839/1578794714717618277/1578794714717618277",
+    "mistbladeVideo": "https://discord.com/channels/1532411927891017839/1576334973684682752/1576359352867098747"
+  }
 }

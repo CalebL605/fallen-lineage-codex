@@ -1,0 +1,30 @@
+{
+  "sources": {
+    "apofar": "https://trello.com/c/e4EPgaB4/250-apofar-0125",
+    "duatisCapture": "https://discord.com/channels/1532411927891017839/1580407680303108257/1580948896828629204",
+    "sebaunCapture": "https://discord.com/channels/1532411927891017839/1580407680303108257/1580407960713171097",
+    "edfar": "https://discord.com/channels/1532411927891017839/1576539088045998141/1578470894055981156",
+    "judgement": "https://trello.com/c/S35iiRcD/193-knight-orderly",
+    "pinning": "https://trello.com/c/R8cws0VC/100-archer",
+    "druid": "https://trello.com/c/PfniXdf6/177-druid-neutral",
+    "ranger": "https://trello.com/c/RX6D9vzA/150-ranger-neutral",
+    "rallying": "https://trello.com/c/U5LGs4MZ/254-rallying",
+    "shieldWall": "https://trello.com/c/1144o5eD/167-sentinel-orderly",
+    "crescendo": "https://trello.com/c/29kNjPKA/257-crescendo",
+    "contagion": "https://trello.com/c/7sJc1sNP/258-contagion"
+  },
+  "resolved": [
+    {"entry":"Apofar / Duatis","answer":"+10% Strength and +10% Spirit. After your Attack or skill hits, the enemy with the least HP takes 20% of that damage as shadow damage. If it goes down, the next enemy takes that damage too.","evidence":"The Devour variant is visible in a December 11 player screenshot; the complete stat bonuses are listed in the community lineage table.","sourceKeys":["apofar","duatisCapture"]},
+    {"entry":"Apofar / Sebaun","answer":"+10% Strength. Devour deals its usual 15% shadow follow-up to the enemy with the least HP and gives that enemy Weak for 1 turn.","evidence":"Community lineage table and December 9 tooltip screenshot.","sourceKeys":["apofar","sebaunCapture"]},
+    {"entry":"Selkar / Edfar","answer":"+5% max HP. Melee attackers get 1 Poison.","evidence":"December 4 lineage screenshot shows Edfar, Common 60%, and +5% max HP.","sourceKeys":["edfar"]},
+    {"entry":"Knight / Judgement","answer":"Deals 50% more damage against Oathbroken, then gives Blind for 1 turn. Costs 3 Energy; cooldown 2; single target. Explicit tags: Melee, Cooldown.","evidence":"Original skill screenshot attached to the Knight card on December 1. Its displayed damage is a character value, not a new base-damage constant.","sourceKeys":["judgement"]},
+    {"entry":"Archer / Pinning Shot","answer":"A target with Slow loses Slow and gets Stun for 1 turn. Otherwise it gets Slow for 2 turns. Costs 1 Energy; cooldown 0; single target. Explicit tags: Projectile, Combo.","evidence":"Original skill screenshot attached November 29. Its displayed scaling percentage is character-dependent.","sourceKeys":["pinning"]},
+    {"entry":"Druid","answer":"Wild Growth unlocks at level 20; Thornroot unlocks at level 30.","evidence":"The community class card labels each skill and its attached screenshot. Druid is Neutral; the card's Chaotic heading is an editorial error.","sourceKeys":["druid"]},
+    {"entry":"Ranger","answer":"Snare Trap unlocks at level 20; Call Hawk unlocks at level 30.","evidence":"The community class card labels each skill and its attached screenshot.","sourceKeys":["ranger"]},
+    {"entry":"Sentinel / Rallying","answer":"Enemies attack this fighter twice as often. Shield Wall gives the caster Rallying for 2 turns, and gives the caster and every ally Fortify for 2 turns. Shield Wall costs 2 Energy and has a 4-turn cooldown. Explicit tags: Warcry, Allies, Cooldown.","evidence":"Complete Rallying status screenshot and Shield Wall skill screenshot.","sourceKeys":["rallying","shieldWall"]},
+    {"entry":"Contagion","answer":"The captured gem tooltip lists Spread, without a 75% Power modifier: the skill's statuses spread to every enemy once per hit, regardless of the number of enemies hit. Category: Payoff.","evidence":"Complete gem screenshot attached December 4. The community restriction says it cannot go on a skill giving a control status; Area and Combo exclusions from the older draft are not supported by that reference.","sourceKeys":["contagion"]}
+  ],
+  "partial": [
+    {"entry":"Crescendo","answer":"Category confirmed as Payoff. Stores 25% of damage dealt for 2 turns, then splits it evenly among enemies as true damage. Adds 1 turn to cooldown.","remaining":"Confirm refresh versus separate storage windows and Echo/repeat behavior. A December 6 player report says procs can stack, but supplies no reproducible setup or full ordering.","sourceKeys":["crescendo"]}
+  ]
+}
